@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="feedback.css">
+    <title>Feedback Form</title>
+</head>
+<body background="feedback_img1">
+    <div class="feedback-form">
+        <h1>Provide Your Feedback</h1>
+        <form action="feedback.php" method="post">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" -required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" maxlength="30" required>
+
+            <label for="feedbackType">Rating</label>
+            <select id="feedbackType" name="feedbackType" required>
+                <option value="" disabled selected>Select feedback type</option>
+                <option value="Poor">Poor</option>
+                <option value="Good">Good</option>
+                <option value="Average">Average</option>
+                <option value="Excelent">Excelent</option>
+            </select>
+
+            <label for="feedback">Feedback</label>
+            <textarea id="feedback" name="feedback" rows="4" maxlength="50" required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+            <form action="index1.html">
+                <br>
+                <br>
+                <input type="submit" value="BACK" style="background-color: rgb(226, 7, 190); color: white; width: 120px; height: 40px;">
+            </form>
+        </form>
+
+    </div>
+</body>
+</html>

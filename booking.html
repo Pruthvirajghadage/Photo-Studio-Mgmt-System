@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Photography Session</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+    <header>
+        <h1>Book a Photography Session</h1>
+    </header>
+    <div class="container">
+        <h2>Choose Your Session</h2>
+        <form id="booking-form" action="booking.php" method="post">
+
+            <label for="sessionType">Session Type:</label>
+            <select id="sessionType" name="sessionType">
+                <option value="product">Product</option>
+                <option value="maternity">Maternity</option>
+                <option value="wedding">Wedding</option>
+                <option value="architectural">Architectural</option>
+                <option value="Event">Event]</option>
+                <option value="fashion">Fashion</option>
+                <option value="food">Food</option>
+            </select>
+
+            <label for="sessionDate">Date:</label>
+            <input type="date" id="sessionDate" name="sessionDate">
+
+         
+
+            <label for="additionalInfo">Additional Information:</label>
+            <textarea id="additionalInfo" name="additionalInfo" rows="4"></textarea>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+/* Styles for the registration page */
+/* You can apply your desired styling here */
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('camera2.jpg'); /* Replace with your image URL */
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+
+.registration-container {
+    background: rgba(200, 173, 173, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 50px;
+    max-width: 400px;
+    text-align: center;
+    margin: 100px auto; /* Center horizontally */
+    float: right; /* Move to the right side */
+}
+
+
+h2 {
+    font: size 30px;px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    text-align: left;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}

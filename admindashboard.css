@@ -1,0 +1,146 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar {
+    width: 250px;
+    background: #2c3e50;
+    color: #ecf0f1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+     
+}
+/* CSS styles for the sidebar GIF */
+.sidebar img {
+    width: 100%; /* Set the width as needed */
+    height: auto; /* Maintain the aspect ratio */
+}
+
+
+.sidebar h1 {
+    margin: 20px;
+    font-size: 30px;
+    color: #ecf0f1;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: medium;
+}
+
+.sidebar li {
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+    color: #ecf0f1;
+    
+}
+
+.sidebar li:hover {
+    background: #34495e;
+}
+
+.content {
+    margin-left: 250px;
+    padding: 20px;
+    font-size: large;
+}
+/* styles.css */
+.content h1 {
+    font-size: 40px;
+   
+}
+
+
+h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.button {
+    background: #3498db;
+    color: #ecf0f1;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover {
+    background: #2980b9;
+    color: #ecf0f1;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+    }
+    
+    .sidebar ul {
+        flex-direction: row;
+    }
+    
+    .sidebar li {
+        padding: 10px;
+    }
+    
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+    /* External CSS stylesheet */
+.red-text {
+    color: rgb(215, 159, 159);
+}
+
+.blue-text {
+    color: rgb(215, 159, 159);
+}
+
+.green-text {
+    color:rgb(215, 159, 159);
+}
+
+.orange-text {
+    color:rgb(215, 159, 159);
+}
+
+.purple-text {
+    color: rgb(215, 159, 159);
+}
+
+.brown-text {
+    color: rgb(215, 159, 159);
+}
+
+.teal-text {
+    color: rgb(215, 159, 159);
+}
+
+}

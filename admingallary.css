@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #33495f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    margin: 20px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+.image-upload {
+    margin-bottom: 20px;
+}
+
+.custom-file-upload {
+    border: 1px solid #ccc;
+    display: inline-block;
+    padding: 6px 12px;
+    cursor: pointer;
+    background-color: #33495f;
+    color: white;
+    border-radius: 5px;
+}
+
+.custom-file-upload:hover {
+    background-color: #33495f;
+}
+
+.image-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.image-card {
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    width: calc(33.33% - 20px); /* Three images per row */
+}
+
+.image-card img {
+    max-width: 100%;
+}
+
+.image-card h3 {
+    margin-top: 10px;
+}
+
+/* Styles for image cards, hover effects, etc. can be added as needed */

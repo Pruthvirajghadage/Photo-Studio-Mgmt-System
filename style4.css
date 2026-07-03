@@ -1,0 +1,15 @@
+/* Add this to your existing CSS */
+.item {
+    margin: 10px;
+    text-align: center;
+}
+
+.item img, .item video {
+    max-width: 100%;
+    border: 2px solid #333;
+}
+
+.description {
+    margin: 5px;
+    font-size: 16px;
+}

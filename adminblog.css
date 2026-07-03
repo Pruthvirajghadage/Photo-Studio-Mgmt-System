@@ -1,0 +1,53 @@
+/* Styles for the admin blog page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #33495f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    margin: 20px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+.blog-post {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.meta {
+    font-size: 14px;
+    color: #777;
+    margin: 5px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #33495f;
+}
+
+a:hover {
+    text-decoration: underline;
+}

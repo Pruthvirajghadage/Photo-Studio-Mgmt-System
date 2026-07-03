@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Module Form</title>
+<link rel="stylesheet" href="payment.css">
+</head>
+<body>
+<div class="container">
+  <h2>Payment Form</h2>
+  <form action="payment.php" method="post">
+    <div class="form-group">
+      <label for="card_number">Card Number</label>
+      <input type="text" id="card_number" name="card_number" placeholder="Enter card number" required>
+    </div>
+    <div class="form-group">
+      <label for="cvv">CVV</label>
+      <input type="text" id="cvv" name="cvv" placeholder="Enter CVV" required>
+    </div>
+    <div class="form-group">
+      <label for="name_on_card">Name on Card</label>
+      <input type="text" id="name_on_card" name="name_on_card" placeholder="Enter name on card" required>
+    </div>
+    <div class="form-group">
+        <label for="Enter_Amount">Enter Amount</label>
+        <input type="text" id="Enter_Amount" name="Enter_Amount" placeholder="Enter Amount" required>
+      </div>
+    <button type="submit">Pay Now</button>
+  </form>
+</div>
+</body>
+</html>

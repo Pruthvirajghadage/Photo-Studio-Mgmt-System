@@ -1,0 +1,15 @@
+/* Add this to your existing CSS */
+.big-image {
+    max-width: 60%;
+    text-align: center;
+}
+
+.big-image img {
+    max-width: 100%;
+    border: 2px solid #333;
+}
+
+.description {
+    margin: 5px;
+    font-size: 16px;
+}

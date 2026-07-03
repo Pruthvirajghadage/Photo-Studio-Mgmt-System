@@ -1,0 +1,44 @@
+/* Add your CSS styles here */
+.content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+header {
+    text-align: center;
+    color: #13155e;
+    font-size: 30px
+    ;
+}
+
+.blog-post {
+    background-color: #fff;
+    border: 1px solid #e1e1e1;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.expandable-blog-content {
+    display: none;
+ 
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+label.read-more-label {
+    display: block;
+    background: #007BFF;
+    color: #fff;
+    padding: 5px 10px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+input[type="checkbox"]:checked + label.read-more-label + .expandable-blog-content {
+    display: block;
+}
